@@ -92,3 +92,7 @@ El servicio está orientado a la predicción y reentrenamiento de un modelo de c
 ## Reentrenamiento
   - El usuario puede subir un archivo CSV con nuevos datos etiquetados (con la columna `Label`), y el servicio actualizará el modelo con estos datos, guardando el nuevo conjunto de entrenamiento y las métricas de rendimiento.
    - Las métricas de rendimiento como precisión, recall y F1 son calculadas y mostradas después del reentrenamiento.
+
+## Documentacion
+[Documentacion BI.pdf](https://github.com/user-attachments/files/19522679/Documentacion.BI.pdf)
+
